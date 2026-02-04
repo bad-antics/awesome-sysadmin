@@ -640,6 +640,7 @@ Software for management of [router](https://en.wikipedia.org/wiki/Router_(comput
 - [OpenVZ](https://openvz.org) - Container-based virtualization for Linux. ([Source Code](https://src.openvz.org/projects/OVZ)) `GPL-2.0` `C`
 - [Podman](https://podman.io) - Daemonless container engine for developing, managing, and running OCI Containers on your Linux System. Containers can either be run as root or in rootless mode. Simply put: `alias docker=podman`. ([Source Code](https://github.com/containers/podman)) `Apache-2.0` `Go`
 - [Portainer Community Edition](https://www.portainer.io/) - Simple management UI for Docker. ([Source Code](https://github.com/portainer/portainer)) `Zlib` `Go`
+- [n01d-docker](https://github.com/bad-antics/n01d-docker) - Pre-configured Docker Compose stacks for security testing, development, and DevOps workflows including pentest, CTF, Julia, and proxy containers. ([Source Code](https://github.com/bad-antics/n01d-docker)) `MIT` `Docker`
 - [systemd-nspawn](https://www.freedesktop.org/software/systemd/man/systemd-nspawn.html) - Lightweight, chroot-like, environment to run an OS or command directly under systemd. ([Source Code](https://github.com/systemd/systemd)) `GPL-2.0` `C`
 
 
