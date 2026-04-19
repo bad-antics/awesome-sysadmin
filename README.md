@@ -561,6 +561,7 @@ A [package manager](https://en.wikipedia.org/wiki/Package_manager) or package-ma
 - [fpm](https://fpm.readthedocs.io/en/latest/) - Versatile multi format package creator. ([Source Code](https://github.com/jordansissel/fpm)) `MIT` `Ruby`
 - [omnibus-ruby](https://github.com/chef/omnibus) - Easily create full-stack installers for your project across a variety of platforms. `Apache-2.0` `Ruby`
 - [tito](https://github.com/dgoodwin/tito) - Builds RPMs for git-based projects. `GPL-2.0` `Python`
+- [Bindboss](https://github.com/grug-group420/Bindboss) - Self-extracting executable packer with dependency checking, SHA-256 hashing, and Ed25519 signing. ([Source Code](https://github.com/grug-group420/Bindboss)) `MIT` `Go`
 
 
 ### Project Management
